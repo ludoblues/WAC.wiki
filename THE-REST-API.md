@@ -3,7 +3,7 @@
 ### POST /connect
 
 This route aims to connect user (register or login).
-* params:
+* payload:
  * ``facebookId``: \<STRING\>
  * ``token``: \<STRING\>
 * response:
