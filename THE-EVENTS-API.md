@@ -51,7 +51,7 @@ Up to you to pick some parts of it, or draw the whole scene at every events.
   { "owner": 0 }, // Serve player 0 left card
   { "owner": 1 }, // Then player 1 left card
   { "owner": 0 }, // Then player 0 right card
-  { "owner": 1 } // Then player 1 right card
+  { "owner": 1 }  // Then player 1 right card
 ]
 ````
 
