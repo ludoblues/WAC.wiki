@@ -84,8 +84,7 @@ Up to you to pick some parts of it, or draw the whole scene at every events.
 ```` json
 [
   { "owner": 0, "caption": "Four of a Kind of AS", "gain": 3000 }, 
-  { "owner": 1, "caption": "Pair of King, Kicker 3", "gain": -1000 },
-  { "owner": 2, "caption": "High King", "gain": -1000 }
+  { "owner": 1, "caption": "Pair of King, Kicker 3", "gain": 250 },
 ]
 ````
 
