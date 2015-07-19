@@ -11,7 +11,7 @@ Before starting serious things, you should take a look at [The Enums](https://gi
 **OK, everything starts now !**  
 
 The first step is to implement the [REST API](https://github.com/ludoblues/WAC/wiki/THE-REST-API) in order to be able to register users.  
-Then, you'll be able to implement the most exciting, [The Events API](https://github.com/ludoblues/WatchAndCash/wiki/THE-EVENTS-API).  
+Then, you'll be able to implement the most exciting, [The Events API](https://github.com/ludoblues/WAC/wiki/THE-EVENTS-API).  
 
 Once you will have read this, see also [The Actions Duration](https://github.com/ludoblues/WAC/wiki/Actions-Durations) to know in advance when the events will show up (when 2 events are separated by a delay and not an action) !
 
