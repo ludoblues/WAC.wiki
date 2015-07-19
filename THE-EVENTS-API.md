@@ -59,7 +59,7 @@ Up to you to pick some parts of it, or draw the whole scene at every events.
 * event slug: ``give-cards``
 * description: This event is fired just after [the deal action](https://github.com/ludoblues/WAC/wiki/THE-EVENTS-API#deal-server---client), in order to provide each players their real hand independently (for security reasons). 
 * action's value model: 
-```` json
+```` js
 [
   { "force": 14, "color": 0 }, // Here is your left card
   { "force": 14, "color": 1 }  // And your right one
