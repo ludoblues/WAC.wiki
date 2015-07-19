@@ -2,7 +2,7 @@
 
 The event API use webSockets.
 
-> The User have to be logged in throught the [REST API's route authentication](https://github.com/ludoblues/WatchAndCash/wiki/THE-REST-API#connectfacebook_idtoken) in order to connect the webSocket Server.
+> The User have to be logged in throught the [REST API's route authentication](https://github.com/ludoblues/WAC/wiki/THE-REST-API#connectfacebook_idtoken) in order to connect the webSocket Server.
 Every anonymous hand checking will be rejected for security reasons. 
 
 ## The "Event JSON" Model
@@ -92,7 +92,7 @@ Up to you to pick some parts of it, or draw the whole scene at every events.
 ## The Players's Events
 ###awake (server -> client)
 * event slug: ``awake``
-* description: Event that tells that the specified player starts to think which action to play (see [the actions duration](https://github.com/ludoblues/WatchAndCash/wiki/Actions-Durations))
+* description: Event that tells that the specified player starts to think which action to play (see [the actions duration](https://github.com/ludoblues/WAC/wiki/Actions-Durations))
 * action's value model: 0 //The player's array index
 
 ###speak (server <-> client)
