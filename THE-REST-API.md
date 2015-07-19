@@ -1,11 +1,11 @@
 ##The REST API
 
-### POST /connect/\<FACEBOOK_ID\>/\<TOKEN\>
+### POST /connect
 
 This route aims to connect user (register or login).
 * params:
- * ``FACEBOOK_ID``: \<STRING\>
- * ``TOKEN``: \<STRING\>
+ * ``facebookId``: \<STRING\>
+ * ``token``: \<STRING\>
 * response:
 ```` json
 {
