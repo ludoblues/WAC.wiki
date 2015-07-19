@@ -34,9 +34,6 @@ This route aims to connect user (register or login).
 ### POST /logout
 
 The user has obviously to be logged in.
-* params:
- * ``FACEBOOK_ID``: \<STRING\>
- * ``TOKEN``: \<STRING\>
 * response:
  * ``{}``
 
