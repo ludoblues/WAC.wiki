@@ -47,11 +47,11 @@ Up to you to pick some parts of it, or draw the whole scene at every events.
 * description: This event action's value is composed by an array representing the players to serve in the restricted order. 
 * action's value model: 
 ```` js
-[ // Serve player 0 left card, then player 1 left card, then player 0 right card, then player 1 right card
-  { "owner": 0 }, 
-  { "owner": 1 },
-  { "owner": 0 }, 
-  { "owner": 1 } 
+[
+  { "owner": 0 }, // Serve player 0 left card
+  { "owner": 1 }, // Then player 1 left card
+  { "owner": 0 }, // Then player 0 right card
+  { "owner": 1 } // Then player 1 right card
 ]
 ````
 
