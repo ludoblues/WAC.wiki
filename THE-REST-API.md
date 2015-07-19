@@ -38,7 +38,7 @@ The user has obviously to be logged in.
  * ``{}``
 
 ### GET /rank/contest/\<FROM\>/\<TO\>
->Return a slice of the current championship ranking.
+Return a slice of the current championship ranking.
 * params:
  * ``FROM``: \<INT\>
  * ``TO``: \<TO\>
