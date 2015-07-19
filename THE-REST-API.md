@@ -2,7 +2,7 @@
 
 ### POST /connect/\<FACEBOOK_ID\>/\<TOKEN\>
 
->This route aims to connect user (register or login).
+This route aims to connect user (register or login).
 * params:
  * ``FACEBOOK_ID``: \<STRING\>
  * ``TOKEN``: \<STRING\>
@@ -33,7 +33,7 @@
 
 ### POST /logout
 
->The user has obviously to be logged in.
+The user has obviously to be logged in.
 * params:
  * ``FACEBOOK_ID``: \<STRING\>
  * ``TOKEN``: \<STRING\>
@@ -60,7 +60,7 @@
 ````
 
 ### GET /rank/money/\<FROM\>/\<TO\>
->Return a slice of money winners.
+Return a slice of money winners.
 * params:
  * ``FROM``: \<INT\>
  * ``TO``: \<TO\>
