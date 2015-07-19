@@ -61,8 +61,8 @@ Up to you to pick some parts of it, or draw the whole scene at every events.
 * action's value model: 
 ```` json
 [
-  { "force": 14, "color": 0 }, 
-  { "force": 14, "color": 1 }
+  { "force": 14, "color": 0 }, // Here is your left card
+  { "force": 14, "color": 1 }  // And your right one
 ]
 ````
 
