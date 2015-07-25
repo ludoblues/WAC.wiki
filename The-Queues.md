@@ -5,12 +5,14 @@ Listen:
   - contest.over
 
 Shape:
+````
 ----
 { 'player', contestId: '', player: { _id: '', points: '' } }
 ----
 { contestId: '', player: { _id: '', points: '' } }
 ----
 { contestId: '' } 
+````
 
 This queue is in charge of transfering the information that a player's points incrementation should be done.
 
